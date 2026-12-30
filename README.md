@@ -6,8 +6,8 @@
 
 <p align="center">
   <img src="assets/icons/qwen.svg" height="20" alt="Qwen"> <b>Qwen 4 at 100 tok/s</b> &nbsp;&nbsp; <img src="assets/icons/deepseek.svg" height="20" alt="DeepSeek"> <b>DeepSeek V4.1 Flash at 30 tok/s</b><br>
-  Runs any model from Hugging Face, with bots that work while you sleep.<br>
-  For NVIDIA, AMD, Intel and Apple Silicon. On Windows, Mac and Linux. Private, free and 100% offline.
+  Runs any open model, including models too large for GPU/RAM - by streaming from SSD.<br>
+  On Windows, Mac and Linux. Private, free and 100% offline.
 </p>
 
 <p align="center">
@@ -86,19 +86,9 @@ An RTX 3090 moves 936 GB per second. These two cheap cards only move a little ov
 
 Put a few of them in a **cycle** and they work as a team: every bot hands its results and files to the next one, so nothing gets lost on the way.
 
-**Example: a faceless AI channel that runs itself overnight**
-
-<table>
-<tr><th width="110" align="left">Bot</th><th width="150" align="left">Role</th><th width="420" align="left">Job</th><th width="210" align="left">Hands over</th></tr>
-<tr><td><b>Scout</b></td><td>Trend finder</td><td>Searches Hacker News and Reddit for AI breakthroughs and picks the five that make people stop scrolling</td><td>Five stories</td></tr>
-<tr><td><b>Digger</b></td><td>Researcher</td><td>Opens the original sources, checks every number and writes research notes</td><td>Notes with sources</td></tr>
-<tr><td><b>Quill</b></td><td>Script writer</td><td>Turns the notes into captivating scripts for Shorts and long videos</td><td>Finished scripts</td></tr>
-</table>
-
-The cycle starts at 5:00 in the morning. You wake up, and the scripts are done.
-
 <table>
 <tr><th width="200" align="left">What bots can do</th><th width="690" align="left">How it works</th></tr>
+<tr><td><b>Any PC task</b></td><td>On Windows, Linux and Mac</td></tr>
 <tr><td><b>Run on a schedule</b></td><td>Once, daily, on certain weekdays, monthly, every few hours, or right now</td></tr>
 <tr><td><b>Work in a cycle</b></td><td>As many bots as you like, one after another, with a message from each one to the next</td></tr>
 <tr><td><b>Use any model</b></td><td>Every bot has its own model: Qwen 4 for one, Mistral for another, DeepSeek for the hard one</td></tr>
@@ -106,10 +96,6 @@ The cycle starts at 5:00 in the morning. You wake up, and the scripts are done.
 <tr><td><b>Tell you</b></td><td>As a normal notification, or across your whole screen like at the end of the clip above</td></tr>
 <tr><td><b>Ask you</b></td><td>When a bot can't go on without you, it asks one short question and waits</td></tr>
 </table>
-
-<p align="center"><img src="assets/screens/bot-edit.png" width="100%" alt="Making a bot in LocalMaxxer: a face, a name, a color and a job in plain words"></p>
-
-Making one takes a minute: a name, a color and a job.
 
 ## PC Maxxer: Qwen 4 Uses Your Computer
 
